@@ -1,0 +1,34 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# MLflow tracking
+mlruns/
+mlflow.db
+
+# Generated files
+logs/
+outputs/
+artifacts/
+data/processed/
+
+# Environment secrets
+.env
+
+# Do not ignore data/raw/churn.csv or models/churn_model.joblib
+# Check permission before uploading the dataset to a public repository
+# Duplicate model files
+models/ohe.pkl
+models/preprocessor.pkl
+models/random_forest_baseline.pkl
+models/random_forest_model.pkl
+models/scaler.pkl
