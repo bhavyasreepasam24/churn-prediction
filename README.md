@@ -160,6 +160,6 @@ This project demonstrates how machine learning and MLOps practices can be combin
 
 ## Author
 
-**Bhavya Sree**
+**Pasam Bhavya Sree**
 
 GitHub: [bhavyasreepasam24](https://github.com/bhavyasreepasam24)
